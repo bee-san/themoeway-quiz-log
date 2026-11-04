@@ -1,5 +1,7 @@
 # TheMoeWay Quiz Log
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 A static weekly-quiz tracker. Quiz history, settings, and queued Anki outcomes are stored in this browser only. Back up and restore through the app; data is not synced between browsers and is not part of the public site.
 
 ## What it does
